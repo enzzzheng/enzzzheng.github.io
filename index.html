@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>En Zheng</title>
+<meta name="claude:search" content="A personal academic homepage for a chemistry PhD candidate working on AI for science. It has an about section, research projects with results, research experience, publications, teaching and skills. Deep teal header band with an illustration of a molecule turning into a neural network graph; like a single-page academic CV website.">
+<meta name="description" content="En Zheng, Ph.D. candidate in Chemistry at Carnegie Mellon University, working on machine learning for science.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#555b63,#9fb0b2);--teal:#0b5d63;--band:light-dark(#0b5d63,#0f3438);--acc:light-dark(#0b5d63,#5cc8c4);--rule:light-dark(#dfe3e6,#24363a);--soft:light-dark(#eef5f5,#122226)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--acc)}a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+nav{position:sticky;top:0;z-index:5;background:var(--band);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px;overflow-x:auto}
+nav b{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:19px;margin-right:auto;white-space:nowrap}
+nav a{color:#d7eeee;text-decoration:none;font-size:14.5px;white-space:nowrap;padding:12px 0}nav a:hover{color:#fff}
+header{background:var(--band);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:40px;padding-bottom:56px}
+header h1{font-size:clamp(40px,6vw,60px)}
+header .role{font-size:19px;margin:16px 0 8px;color:#e9f6f6}
+header .aff{color:#b9dcdc;margin:0 0 24px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #8cc6c6;border-radius:999px;color:#fff;text-decoration:none;font-size:15px}
+.links a:hover{background:#ffffff1a}.links a.pri{background:#fff;color:#0b5d63;border-color:#fff}
+.mail{margin-top:14px;font-size:14.5px;color:#b9dcdc}
+header svg{width:100%;height:auto;display:block}
+section{padding:56px 0;border-top:1px solid var(--rule)}
+section h2{font-size:clamp(30px,4vw,40px);margin-bottom:28px}
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px}
+.about p{margin:0 0 14px;max-width:68ch}
+.facts{display:grid;gap:14px;align-content:start}
+.fact{background:var(--soft);padding:16px 20px;border-radius:6px}
+.fact small{display:block;color:var(--mute);font-size:13.5px}.fact span{font-size:17px}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{border:1px solid var(--rule);border-radius:8px;padding:24px 26px;display:flex;flex-direction:column}
+.card h3{font-size:22px;margin-bottom:6px}
+.meta{color:var(--mute);font-size:14px;margin-bottom:12px}
+.big{display:flex;flex-wrap:wrap;gap:22px;margin:4px 0 14px}
+.big div{line-height:1.2}.big strong{display:block;font-family:"Libre Caslon Text",serif;font-weight:400;font-size:30px;color:var(--acc)}.big span{font-size:13.5px;color:var(--mute)}
+ul{margin:0;padding-left:1.1em}li{margin:0 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}
+.tags i{font-style:normal;font-size:13px;background:var(--soft);padding:3px 10px;border-radius:999px}
+.row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row .when{color:var(--mute);font-size:14.5px}
+.row h3{font-size:20px;margin-bottom:2px}.row .sub{color:var(--mute);margin-bottom:8px;font-size:15px}
+ol.pubs{padding-left:1.6em}ol.pubs li{margin-bottom:14px;max-width:90ch}
+ol.pubs .t{font-weight:600}ol.pubs em{color:var(--mute)}
+.me{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px}
+.skills h3{font-family:Inter,sans-serif;font-weight:600;font-size:15px;margin-bottom:4px}.skills p{margin:0;color:var(--mute)}
+footer{background:var(--band);color:#b9dcdc;padding:28px 0;font-size:14px}footer a{color:#fff}
+@media(max-width:860px){header .wrap,.about,.proj,.skills{grid-template-columns:minmax(0,1fr)}header svg{max-width:480px;margin:0 auto}.row{grid-template-columns:minmax(0,1fr);gap:4px}nav .wrap{gap:16px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>En Zheng</b><a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="cv.pdf">CV</a></div></nav>
+
+<header><div class="wrap">
+  <div>
+    <h1>En Zheng</h1>
+    <p class="role">Ph.D. candidate in Chemistry, working on machine learning for science</p>
+    <p class="aff">Carnegie Mellon University · Pittsburgh, PA · Expected May 2027</p>
+    <div class="links">
+      <a class="pri" href="cv.pdf">Download CV</a>
+      <a href="https://github.com/enzzzheng">GitHub</a>
+      <a href="https://www.linkedin.com/in/en-zheng-1326b4264/">LinkedIn</a>
+      <a href="mailto:enzheng@andrew.cmu.edu">Email</a>
+    </div>
+    <p class="mail">enzheng@andrew.cmu.edu</p>
+  </div>
+  <svg viewBox="0 0 520 380" role="img" aria-label="A molecule on the left whose atoms connect into a layered neural network on the right">
+    <g stroke="#7fc4c2" stroke-width="2" fill="none" opacity=".9">
+      <polygon points="90,120 140,91 190,120 190,178 140,207 90,178"/>
+      <polygon points="190,178 240,149 290,178 290,236 240,265 190,236"/>
+      <line x1="90" y1="120" x2="50" y2="96"/><line x1="140" y1="207" x2="140" y2="262"/><line x1="140" y1="91" x2="140" y2="40"/>
+      <line x1="98" y1="128" x2="98" y2="170"/><line x1="182" y1="128" x2="182" y2="170" opacity=".6"/>
+    </g>
+    <g stroke="#cfe9e8" stroke-width="1" opacity=".45">
+      <path d="M290 178L380 90M290 178L380 160M290 178L380 230M290 178L380 300M290 236L380 90M290 236L380 160M290 236L380 230M290 236L380 300M240 149L380 90M240 265L380 300"/>
+      <path d="M380 90L470 130M380 90L470 250M380 160L470 130M380 160L470 250M380 230L470 130M380 230L470 250M380 300L470 130M380 300L470 250"/>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="90" cy="120" r="9"/><circle cx="140" cy="91" r="9"/><circle cx="190" cy="120" r="9"/><circle cx="90" cy="178" r="9"/><circle cx="140" cy="207" r="9"/>
+      <circle cx="190" cy="178" r="10" fill="#5cc8c4"/><circle cx="240" cy="149" r="9"/><circle cx="290" cy="178" r="10" fill="#5cc8c4"/><circle cx="290" cy="236" r="10" fill="#5cc8c4"/><circle cx="240" cy="265" r="9"/><circle cx="190" cy="236" r="9"/>
+      <circle cx="50" cy="96" r="6" opacity=".7"/><circle cx="140" cy="262" r="6" opacity=".7"/><circle cx="140" cy="40" r="7" opacity=".7"/>
+    </g>
+    <g fill="#0b5d63" stroke="#ffffff" stroke-width="2.5">
+      <circle cx="380" cy="90" r="13"/><circle cx="380" cy="160" r="13"/><circle cx="380" cy="230" r="13"/><circle cx="380" cy="300" r="13"/>
+      <circle cx="470" cy="130" r="15" fill="#5cc8c4"/><circle cx="470" cy="250" r="15" fill="#5cc8c4"/>
+    </g>
+    <g fill="#b9dcdc" font-family="Inter,sans-serif" font-size="13">
+      <text x="98" y="330">molecules and proteins</text><text x="356" y="350">learned models</text>
+    </g>
+  </svg>
+</div></header>
+
+<main>
+<section id="about"><div class="wrap about">
+  <div>
+    <h2>About</h2>
+    <p>I am a Ph.D. candidate in Chemistry at Carnegie Mellon University, looking for research scientist and applied ML roles in AI for Science. My work combines generative and self-supervised deep learning with molecular simulation and hands-on experiments.</p>
+    <p>In the lab I design and synthesize γ-peptide nucleic acids that recognize specific DNA and RNA sequences, and I use DFT and molecular dynamics to decide which designs to make. On the machine-learning side I have benchmarked diffusion-generated protein ensembles for variant-effect prediction, studied why self-supervised biosignal Transformers behave differently, and built speech and language models from first principles.</p>
+    <p>Before CMU I did computational chemistry (DFT and QM/MM) at Zhejiang University and materials research at Sichuan University.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><small>Ph.D., Chemistry</small><span>Carnegie Mellon University · 2027 (expected) · GPA 3.92</span></div>
+    <div class="fact"><small>M.S., Computational Chemistry</small><span>Zhejiang University · 2022</span></div>
+    <div class="fact"><small>B.S., Chemistry</small><span>Sichuan University · 2019</span></div>
+    <div class="fact"><small>Teaching</small><span>TA, CMU Introduction to Deep Learning (11-785)</span></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>AI for Science projects</h2>
+  <div class="proj" id="projlist"></div>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <h2>Research experience</h2>
+  <div id="reslist"></div>
+</div></section>
+
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <ol class="pubs" id="publist"></ol>
+</div></section>
+
+<section id="teaching"><div class="wrap">
+  <h2>Teaching</h2>
+  <div id="teachlist"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skilllist"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">En Zheng · <a href="https://github.com/enzzzheng">GitHub</a> · <a href="https://www.linkedin.com/in/en-zheng-1326b4264/">LinkedIn</a> · enzheng@andrew.cmu.edu</div></footer>
+
+<script>
+{
+const projects=[
+ {t:"Mechanistic diagnosis of self-supervised biosignal Transformers",m:"Independent research with a collaborator · June 2026 to present · manuscript in preparation",
+  big:[["27","PatchTST encoders pretrained"],["53–89%","gap closed by probe regularization"],["81","module transplants"]],
+  b:["Pretrained 27 PatchTST encoders (masked autoencoding, denoising, TS2Vec-style contrastive; 3 seeds each) on EEG sleep staging, multi-label ECG diagnosis and smartphone activity recognition. Tuning only the linear probe's regularization shrinks the denoising vs. contrastive gap by 53–89% across the three tasks on locked test splits.",
+     "Ran 81 within-seed module transplants showing the remaining gap follows the Transformer blocks rather than the tokenizer on two of three tasks (block effect up to 7.5 vs. at most 0.9 F1 points).",
+     "Evaluated a pre-registered, label-free block-reset rule for low-label fine-tuning (+1.9 / −3.1 F1 points on sleep / activity) and reported it as a negative result."],
+  tags:["Self-supervised learning","Transformers","Time series","EEG / ECG"]},
+ {t:"Generative diffusion ensembles for protein variant-effect prediction",m:"CMU Generative AI for Biomedicine, 3-person team · Oct. to Dec. 2026",
+  big:[["60","variants across 5 proteins"],["1.48×","mutation localization vs. 0.92× null"],["0.509","|ρ| single-structure burial"]],
+  b:["Benchmarked BioEmu diffusion-sampled conformational ensembles (85 × 1,000 samples) against sequence and single-structure baselines.",
+     "Spatial-enrichment permutation tests show the model localizes mutations (p < 0.0001) but cannot rank severity (Spearman ρ = 0.05 vs. ΔΔG).",
+     "Single-structure solvent burial outperforms the full ensemble pipeline (|ρ| = 0.509 vs. 0.372), placing the bottleneck upstream of the diffusion sampler."],
+  tags:["Diffusion models","BioEmu","Protein structure"]},
+ {t:"Sequence models for speech recognition and language modeling",m:"CMU 11-785 and 10-601 coursework, individual",
+  big:[["4.84","phoneme edit distance (top 27%)"],["11.9%","character error rate"]],
+  b:["Unaligned speech-to-phoneme recognition with a 13.2M-parameter pyramidal BiLSTM-CTC model (4× time downsampling), reaching 4.84 phoneme edit distance on Kaggle.",
+     "End-to-end word-level ASR with a 22.3M-parameter joint CTC–attention Transformer (BPE subwords, SpecAugment), reaching 11.9% character error rate.",
+     "Implemented multi-head attention, causal masking and autoregressive Transformer and RNN language models from first principles, with width and data-scaling ablations."],
+  tags:["Speech recognition","CTC","Transformers","Language models"]},
+ {t:"Diffusion-based augmentation for adverse-condition fruit detection",m:"CMU Introduction to Deep Learning (11-785), 4-person team · Sept. to Dec. 2025",
+  big:[["0.747 → 0.839","low-light mAP@0.5"],["0.707 → 0.911","low-light recall"]],
+  b:["Synthesized adverse-weather imagery with Stable Diffusion v1.5 Img2Img and physics-inspired PIL degradations, finding that diffusion moves objects and corrupts box labels.",
+     "Built a label-preserving low-light / fog robustness benchmark, measuring 9.7% and 14.1% mAP@0.5 drops in YOLOv9; SGZ enhance-then-detect preprocessing collapses mAP further to 0.595.",
+     "Benchmarked an illumination-invariant YOLA detector, which surpasses the normal-light baseline (0.827) in low light."],
+  tags:["Stable Diffusion","Object detection","Robustness"]}
+];
+const research=[
+ {w:"Sept. 2022 to present",t:"Carnegie Mellon University, Department of Chemistry",s:"Ph.D. Researcher · Biochemistry",
+  b:["Design and carry out multi-step synthesis of bifacial nucleobases (Janus bases) and γ-peptide nucleic acid (γ-PNA) monomers, and assemble PNA oligomers by solid-phase synthesis for sequence-specific DNA/RNA recognition; characterize by NMR, MS, HPLC and MALDI-TOF.",
+     "Measure binding strength and selectivity of PNA–DNA/RNA complexes with UV/Vis thermal melting, circular dichroism and EMSA.",
+     "Pair experiments with DFT and molecular dynamics to explain recognition strength and specificity, and use calculations to prioritize which designs to make."]},
+ {w:"Sept. 2019 to June 2022",t:"Zhejiang University, Department of Chemistry",s:"Graduate Researcher · Computational Chemistry",
+  b:["First-author DFT study of graphdiyne-supported single-atom Ti catalysts for water dissociation, mapping reaction pathways and energy barriers.",
+     "Mechanistic DFT studies of metal-free CO oxidation, and QM/MM studies of enzyme specificity and hydrolysis (cysteinyl-tRNA synthetase, MMP-9).",
+     "Co-developed real-time molecular dynamics visualization of alcohol–water mixtures for chemistry education (J. Chem. Educ.)."]},
+ {w:"March 2018 to May 2019",t:"Sichuan University, College of Chemistry",s:"Undergraduate Researcher · Materials Science",
+  b:["Synthesized a self-healing polyurethane elastomer with defined architecture and microphase morphology, and related its H-bonding and stacking structure to mechanical and healing performance."]}
+];
+const teaching=[
+ {w:"Jan. to Dec. 2026",t:"Introduction to Deep Learning (CMU 11-785)",s:"Teaching Assistant · School of Computer Science",
+  b:["Led six recitations and developed slides on Generative Adversarial Networks; held weekly office hours and mentored four study groups and two student team projects."]},
+ {w:"Sept. 2019 to present",t:"Zhejiang University and Carnegie Mellon University",s:"Teaching Assistant · Chemistry labs and courses",
+  b:["TA for six chemistry courses (general, analytical and computational chemistry); developed course materials and problem sets, and mentored laboratory and molecular simulation projects."]}
+];
+const pubs=[
+ ["Insights into graphdiyne-supported single Ti for water dissociation reaction.","<span class=me>En Zheng</span>, Guangyu He, Chao Shang, Binbin Chen, Qi Wang, Yingchun Liu.","Computational and Theoretical Chemistry, 1207 (2022), 113499."],
+ ["Bringing Molecules to Life in the Classroom: Real-Time Molecular Dynamics Visualization of the Microstructure of Alcohol–Water Mixtures.","Yingchun Liu, <span class=me>En Zheng</span>, Longtao Luo, Qi Wang.","Journal of Chemical Education, 103.1 (2025): 307–317."],
+ ["Self-Avoiding Gamma Peptide Nucleic Acids for Selective Targeting of RNA Secondary Structures.","Isha Dhami, Shivaji A. Thadke, J. Dinithi R. Perera, Ramesh Batwal, <span class=me>En Zheng</span>, Savani W. Thrikawala, Babita Aryal, Danith H. Ly.","ACS Chemical Biology, 21.4 (2026): 666."],
+ ["Photo-Initiated in situ synthesis of polypyrrole Fe-Coated porous silicon microspheres for High-performance Lithium-ion battery anodes.","Zeyu Xu, <span class=me>En Zheng</span>, Ziwei Xiao, Haibo Shao, Yingchun Liu, Jianming Wang.","Chemical Engineering Journal, 459 (2023): 141543."],
+ ["Fundamentals behind the specificity of Cysteinyl-tRNA synthetase: MD and QM/MM joint investigations.","Binbin Chen, Basel Mansour, <span class=me>En Zheng</span>, Yingchun Liu, James W. Gauld, Qi Wang.","Proteins: Structure, Function, and Bioinformatics, 91 (2023), 354–362."],
+ ["Hydrolysis Mechanism of the Linkers by Matrix Metalloproteinase-9 Using QM/MM Calculations.","Binbin Chen, Zhengzhong Kang, <span class=me>En Zheng</span>, Yingchun Liu, James W. Gauld, Qi Wang.","Journal of Chemical Information and Modeling, 61 (2021), 5203–5211."],
+ ["Monocyte Chemotactic Protein-Induced Protein 1 (MCPIP-1): A Key Player of Host Defense and Immune Regulation.","Zhuqing Jin, <span class=me>En Zheng</span>, Candice Sareli, Pappachan E. Kolattukudy, Jianli Niu.","Frontiers in Immunology, 12 (2021), 727861."],
+ ["A robust self-healing polyurethane elastomer: From H-bonds and stacking interactions to well-defined microphase morphology.","Cheng-Jie Fan, Zi-Chun Huang, Bei Li, Wen-Xia Xiao, <span class=me>En Zheng</span>, Ke-Ke Yang, Yu-Zhong Wang.","SCIENCE CHINA Materials, 62 (2019), 1188–1198."]
+];
+const skills=[
+ ["Programming and tools","Python, PyTorch, NumPy, SciPy, MDTraj; Linux, Git, LaTeX; distributed multi-GPU training on HPC clusters (PSC Bridges-2, ACCESS Delta)"],
+ ["Machine learning","Transformers and sequence models (attention, RNN/LSTM, CTC); self-supervised and contrastive representation learning; diffusion models; LLM adaptation and prompting; reinforcement learning; multimodal model evaluation; time-series modeling"],
+ ["Computational chemistry","DFT and quantum chemistry (Quantum Espresso, Gaussian, VASP); molecular dynamics (Gromacs); QM/MM workflows"],
+ ["Experimental techniques","Organic and solid-phase synthesis; NMR, mass spectrometry, HPLC, MALDI-TOF, FT-IR, UV/Vis, EMSA, cell culture"]
+];
+const li=a=>"<ul>"+a.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+const row=r=>`<div class="row"><div class="when">${r.w}</div><div><h3>${r.t}</h3><div class="sub">${r.s}</div>${li(r.b)}</div></div>`;
+document.getElementById("projlist").innerHTML=projects.map(p=>`<article class="card"><h3>${p.t}</h3><div class="meta">${p.m}</div><div class="big">${p.big.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join("")}</div>${li(p.b)}<div class="tags">${p.tags.map(x=>"<i>"+x+"</i>").join("")}</div></article>`).join("");
+document.getElementById("reslist").innerHTML=research.map(row).join("");
+document.getElementById("teachlist").innerHTML=teaching.map(row).join("");
+document.getElementById("publist").innerHTML=pubs.map(([t,a,j])=>`<li><span class="t">${t}</span> ${a} <em>${j}</em></li>`).join("");
+document.getElementById("skilllist").innerHTML=skills.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
+}
+</script>
+</body>
+</html>
