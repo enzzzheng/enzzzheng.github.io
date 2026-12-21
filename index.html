@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>En Zheng</title>
-<meta name="claude:search" content="A personal academic homepage for a chemistry PhD candidate working on AI for science. It has an about section, research projects with results, research experience, publications, teaching and skills. Deep teal header band with an illustration of a molecule turning into a neural network graph; like a single-page academic CV website.">
+<meta name="claude:search" content="A personal academic homepage for a chemistry PhD candidate working on AI for science. It has an about section, education, skills, research projects with results, research experience, publications and teaching. Deep teal header band with a portrait photo beside the name; like a single-page academic CV website.">
 <meta name="description" content="En Zheng, Ph.D. candidate in Chemistry at Carnegie Mellon University, working on machine learning for science.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -31,10 +31,10 @@ header .aff{color:#b9dcdc;margin:0 0 24px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #8cc6c6;border-radius:999px;color:#fff;text-decoration:none;font-size:15px}
 .links a:hover{background:#ffffff1a}.links a.pri{background:#fff;color:#0b5d63;border-color:#fff}
 .mail{margin-top:14px;font-size:14.5px;color:#b9dcdc}
-header svg{width:100%;height:auto;display:block}
+.ph{margin:0;justify-self:center;width:min(100%,340px)}.ph img{width:100%;height:auto;display:block;border-radius:10px;border:6px solid #ffffff22;box-shadow:0 18px 40px #0004}
 section{padding:56px 0;border-top:1px solid var(--rule)}
 section h2{font-size:clamp(30px,4vw,40px);margin-bottom:28px}
-.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px}
+.lead{font-size:18px;max-width:72ch;margin:0}.res{margin:0;max-width:80ch}
 .about p{margin:0 0 14px;max-width:68ch}
 .facts{display:grid;gap:14px;align-content:start}
 .fact{background:var(--soft);padding:16px 20px;border-radius:6px}
@@ -58,16 +58,16 @@ ol.pubs .t{font-weight:600}ol.pubs em{color:var(--mute)}
 .skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px}
 .skills h3{font-family:Inter,sans-serif;font-weight:600;font-size:15px;margin-bottom:4px}.skills p{margin:0;color:var(--mute)}
 footer{background:var(--band);color:#b9dcdc;padding:28px 0;font-size:14px}footer a{color:#fff}
-@media(max-width:860px){header .wrap,.about,.proj,.skills{grid-template-columns:minmax(0,1fr)}header svg{max-width:480px;margin:0 auto}.row{grid-template-columns:minmax(0,1fr);gap:4px}nav .wrap{gap:16px}}
+@media(max-width:860px){header .wrap,.skills{grid-template-columns:minmax(0,1fr)}.ph{width:min(70%,280px)}.row{grid-template-columns:minmax(0,1fr);gap:4px}nav .wrap{gap:16px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>En Zheng</b><a href="#about">About</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="cv.pdf">CV</a></div></nav>
+<nav><div class="wrap"><b>En Zheng</b><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="cv.pdf">CV</a></div></nav>
 
 <header><div class="wrap">
   <div>
     <h1>En Zheng</h1>
-    <p class="role">Ph.D. candidate in Chemistry, working on machine learning for science</p>
+    <p class="role">Ph.D. candidate in Chemistry &amp; AI4S</p>
     <p class="aff">Carnegie Mellon University · Pittsburgh, PA · Expected May 2027</p>
     <div class="links">
       <a class="pri" href="cv.pdf">Download CV</a>
@@ -77,51 +77,28 @@ footer{background:var(--band);color:#b9dcdc;padding:28px 0;font-size:14px}footer
     </div>
     <p class="mail">enzheng@andrew.cmu.edu</p>
   </div>
-  <svg viewBox="0 0 520 380" role="img" aria-label="A molecule on the left whose atoms connect into a layered neural network on the right">
-    <g stroke="#7fc4c2" stroke-width="2" fill="none" opacity=".9">
-      <polygon points="90,120 140,91 190,120 190,178 140,207 90,178"/>
-      <polygon points="190,178 240,149 290,178 290,236 240,265 190,236"/>
-      <line x1="90" y1="120" x2="50" y2="96"/><line x1="140" y1="207" x2="140" y2="262"/><line x1="140" y1="91" x2="140" y2="40"/>
-      <line x1="98" y1="128" x2="98" y2="170"/><line x1="182" y1="128" x2="182" y2="170" opacity=".6"/>
-    </g>
-    <g stroke="#cfe9e8" stroke-width="1" opacity=".45">
-      <path d="M290 178L380 90M290 178L380 160M290 178L380 230M290 178L380 300M290 236L380 90M290 236L380 160M290 236L380 230M290 236L380 300M240 149L380 90M240 265L380 300"/>
-      <path d="M380 90L470 130M380 90L470 250M380 160L470 130M380 160L470 250M380 230L470 130M380 230L470 250M380 300L470 130M380 300L470 250"/>
-    </g>
-    <g fill="#ffffff">
-      <circle cx="90" cy="120" r="9"/><circle cx="140" cy="91" r="9"/><circle cx="190" cy="120" r="9"/><circle cx="90" cy="178" r="9"/><circle cx="140" cy="207" r="9"/>
-      <circle cx="190" cy="178" r="10" fill="#5cc8c4"/><circle cx="240" cy="149" r="9"/><circle cx="290" cy="178" r="10" fill="#5cc8c4"/><circle cx="290" cy="236" r="10" fill="#5cc8c4"/><circle cx="240" cy="265" r="9"/><circle cx="190" cy="236" r="9"/>
-      <circle cx="50" cy="96" r="6" opacity=".7"/><circle cx="140" cy="262" r="6" opacity=".7"/><circle cx="140" cy="40" r="7" opacity=".7"/>
-    </g>
-    <g fill="#0b5d63" stroke="#ffffff" stroke-width="2.5">
-      <circle cx="380" cy="90" r="13"/><circle cx="380" cy="160" r="13"/><circle cx="380" cy="230" r="13"/><circle cx="380" cy="300" r="13"/>
-      <circle cx="470" cy="130" r="15" fill="#5cc8c4"/><circle cx="470" cy="250" r="15" fill="#5cc8c4"/>
-    </g>
-    <g fill="#b9dcdc" font-family="Inter,sans-serif" font-size="13">
-      <text x="98" y="330">molecules and proteins</text><text x="356" y="350">learned models</text>
-    </g>
-  </svg>
+  <figure class="ph"><img src="photo.jpg" alt="Portrait of En Zheng" width="640" height="800"></figure>
 </div></header>
 
 <main>
-<section id="about"><div class="wrap about">
-  <div>
-    <h2>About</h2>
-    <p>I am a Ph.D. candidate in Chemistry at Carnegie Mellon University, looking for research scientist and applied ML roles in AI for Science. My work combines generative and self-supervised deep learning with molecular simulation and hands-on experiments.</p>
-    <p>In the lab I design and synthesize γ-peptide nucleic acids that recognize specific DNA and RNA sequences, and I use DFT and molecular dynamics to decide which designs to make. On the machine-learning side I have benchmarked diffusion-generated protein ensembles for variant-effect prediction, studied why self-supervised biosignal Transformers behave differently, and built speech and language models from first principles.</p>
-    <p>Before CMU I did computational chemistry (DFT and QM/MM) at Zhejiang University and materials research at Sichuan University.</p>
-  </div>
-  <div class="facts">
-    <div class="fact"><small>Ph.D., Chemistry</small><span>Carnegie Mellon University · 2027 (expected) · GPA 3.92</span></div>
-    <div class="fact"><small>M.S., Computational Chemistry</small><span>Zhejiang University · 2022</span></div>
-    <div class="fact"><small>B.S., Chemistry</small><span>Sichuan University · 2019</span></div>
-    <div class="fact"><small>Teaching</small><span>TA, CMU Introduction to Deep Learning (11-785)</span></div>
-  </div>
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p class="lead">I am a Ph.D. candidate at Carnegie Mellon University working at the intersection of chemistry and machine learning. I build and evaluate deep learning models for scientific data, grounded in molecular simulation and hands-on wet-lab experiments, and I am looking for research scientist roles in AI for Science.</p>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div id="edulist"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skilllist"></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
   <h2>AI for Science projects</h2>
-  <div class="proj" id="projlist"></div>
+  <div id="projlist"></div>
 </div></section>
 
 <section id="research"><div class="wrap">
@@ -139,10 +116,6 @@ footer{background:var(--band);color:#b9dcdc;padding:28px 0;font-size:14px}footer
   <div id="teachlist"></div>
 </div></section>
 
-<section id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="skills" id="skilllist"></div>
-</div></section>
 </main>
 
 <footer><div class="wrap">En Zheng · <a href="https://github.com/enzzzheng">GitHub</a> · <a href="https://www.linkedin.com/in/en-zheng-1326b4264/">LinkedIn</a> · enzheng@andrew.cmu.edu</div></footer>
@@ -150,30 +123,19 @@ footer{background:var(--band);color:#b9dcdc;padding:28px 0;font-size:14px}footer
 <script>
 {
 const projects=[
- {t:"Mechanistic diagnosis of self-supervised biosignal Transformers",m:"Independent research with a collaborator · June 2026 to present · manuscript in preparation",
-  big:[["27","PatchTST encoders pretrained"],["53–89%","gap closed by probe regularization"],["81","module transplants"]],
-  b:["Pretrained 27 PatchTST encoders (masked autoencoding, denoising, TS2Vec-style contrastive; 3 seeds each) on EEG sleep staging, multi-label ECG diagnosis and smartphone activity recognition. Tuning only the linear probe's regularization shrinks the denoising vs. contrastive gap by 53–89% across the three tasks on locked test splits.",
-     "Ran 81 within-seed module transplants showing the remaining gap follows the Transformer blocks rather than the tokenizer on two of three tasks (block effect up to 7.5 vs. at most 0.9 F1 points).",
-     "Evaluated a pre-registered, label-free block-reset rule for low-label fine-tuning (+1.9 / −3.1 F1 points on sleep / activity) and reported it as a negative result."],
-  tags:["Self-supervised learning","Transformers","Time series","EEG / ECG"]},
- {t:"Generative diffusion ensembles for protein variant-effect prediction",m:"CMU Generative AI for Biomedicine, 3-person team · Oct. to Dec. 2026",
-  big:[["60","variants across 5 proteins"],["1.48×","mutation localization vs. 0.92× null"],["0.509","|ρ| single-structure burial"]],
-  b:["Benchmarked BioEmu diffusion-sampled conformational ensembles (85 × 1,000 samples) against sequence and single-structure baselines.",
-     "Spatial-enrichment permutation tests show the model localizes mutations (p < 0.0001) but cannot rank severity (Spearman ρ = 0.05 vs. ΔΔG).",
-     "Single-structure solvent burial outperforms the full ensemble pipeline (|ρ| = 0.509 vs. 0.372), placing the bottleneck upstream of the diffusion sampler."],
-  tags:["Diffusion models","BioEmu","Protein structure"]},
- {t:"Sequence models for speech recognition and language modeling",m:"CMU 11-785 and 10-601 coursework, individual",
-  big:[["4.84","phoneme edit distance (top 27%)"],["11.9%","character error rate"]],
-  b:["Unaligned speech-to-phoneme recognition with a 13.2M-parameter pyramidal BiLSTM-CTC model (4× time downsampling), reaching 4.84 phoneme edit distance on Kaggle.",
-     "End-to-end word-level ASR with a 22.3M-parameter joint CTC–attention Transformer (BPE subwords, SpecAugment), reaching 11.9% character error rate.",
-     "Implemented multi-head attention, causal masking and autoregressive Transformer and RNN language models from first principles, with width and data-scaling ablations."],
-  tags:["Speech recognition","CTC","Transformers","Language models"]},
- {t:"Diffusion-based augmentation for adverse-condition fruit detection",m:"CMU Introduction to Deep Learning (11-785), 4-person team · Sept. to Dec. 2025",
-  big:[["0.747 → 0.839","low-light mAP@0.5"],["0.707 → 0.911","low-light recall"]],
-  b:["Synthesized adverse-weather imagery with Stable Diffusion v1.5 Img2Img and physics-inspired PIL degradations, finding that diffusion moves objects and corrupts box labels.",
-     "Built a label-preserving low-light / fog robustness benchmark, measuring 9.7% and 14.1% mAP@0.5 drops in YOLOv9; SGZ enhance-then-detect preprocessing collapses mAP further to 0.595.",
-     "Benchmarked an illumination-invariant YOLA detector, which surpasses the normal-light baseline (0.827) in low light."],
-  tags:["Stable Diffusion","Object detection","Robustness"]}
+ {w:"June 2026 to present",t:"Mechanistic diagnosis of self-supervised biosignal Transformers",s:"Independent research with a collaborator · manuscript in preparation",
+  r:"Across 27 PatchTST encoders pretrained on EEG, ECG and activity data, tuning only the linear probe shrinks the denoising vs. contrastive gap by 53–89%; 81 module transplants trace the remaining gap to the Transformer blocks on two of three tasks."},
+ {w:"Oct. to Dec. 2026",t:"Generative diffusion ensembles for protein variant-effect prediction",s:"CMU Generative AI for Biomedicine · 3-person team",
+  r:"BioEmu ensembles localize mutations (1.48× vs. 0.92× null, p < 0.0001) but cannot rank severity (Spearman ρ = 0.05 vs. ΔΔG); a single-structure solvent-burial baseline does better (|ρ| = 0.509 vs. 0.372)."},
+ {w:"Oct. to Dec. 2025",t:"Sequence models for speech recognition and language modeling",s:"CMU 11-785 and 10-601 coursework · individual",
+  r:"Pyramidal BiLSTM-CTC phoneme recognizer reaching 4.84 edit distance on Kaggle (top 27%); joint CTC–attention Transformer ASR reaching 11.9% character error rate."},
+ {w:"Sept. to Dec. 2025",t:"Diffusion-based augmentation for adverse-condition fruit detection",s:"CMU Introduction to Deep Learning (11-785) · 4-person team",
+  r:"Label-preserving low-light / fog benchmark showing 9.7% and 14.1% mAP@0.5 drops in YOLOv9; an illumination-invariant YOLA detector lifts low-light mAP@0.5 from 0.747 to 0.839."}
+];
+const education=[
+ {w:"2022 to 2027 (expected)",t:"Carnegie Mellon University",s:"Ph.D. in Chemistry &amp; AI4S"},
+ {w:"2019 to 2022",t:"Zhejiang University",s:"M.S. in Computational Chemistry"},
+ {w:"2015 to 2019",t:"Sichuan University",s:"B.S. in Chemistry"}
 ];
 const research=[
  {w:"Sept. 2022 to present",t:"Carnegie Mellon University, Department of Chemistry",s:"Ph.D. Researcher · Biochemistry",
@@ -210,8 +172,9 @@ const skills=[
  ["Experimental techniques","Organic and solid-phase synthesis; NMR, mass spectrometry, HPLC, MALDI-TOF, FT-IR, UV/Vis, EMSA, cell culture"]
 ];
 const li=a=>"<ul>"+a.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
-const row=r=>`<div class="row"><div class="when">${r.w}</div><div><h3>${r.t}</h3><div class="sub">${r.s}</div>${li(r.b)}</div></div>`;
-document.getElementById("projlist").innerHTML=projects.map(p=>`<article class="card"><h3>${p.t}</h3><div class="meta">${p.m}</div><div class="big">${p.big.map(([n,l])=>`<div><strong>${n}</strong><span>${l}</span></div>`).join("")}</div>${li(p.b)}<div class="tags">${p.tags.map(x=>"<i>"+x+"</i>").join("")}</div></article>`).join("");
+const row=r=>`<div class="row"><div class="when">${r.w}</div><div><h3>${r.t}</h3><div class="sub">${r.s}</div>${r.b?li(r.b):""}${r.r?`<p class="res">${r.r}</p>`:""}</div></div>`;
+document.getElementById("projlist").innerHTML=projects.map(row).join("");
+document.getElementById("edulist").innerHTML=education.map(row).join("");
 document.getElementById("reslist").innerHTML=research.map(row).join("");
 document.getElementById("teachlist").innerHTML=teaching.map(row).join("");
 document.getElementById("publist").innerHTML=pubs.map(([t,a,j])=>`<li><span class="t">${t}</span> ${a} <em>${j}</em></li>`).join("");
